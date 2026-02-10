@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>For many enterprises, AI isn’t delivering. The solution is
+    knowledge graphs.</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white-50 font-sans">
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+  <div class="max-w-5xl mx-auto mt-6 md:p-6 text-center">
+    <!-- Title + Button -->
+    <h1 class="text-3xl md:text-3xl font-bold leading-snug text-gray-900">
+      For many enterprises, AI isn’t delivering. The solution is
+      knowledge graphs.
+    </h1>
+
+    <button id="downloadBtn"
+      class="mt-6  justify-center bg-red-600 hover:bg-red-700 text-white px-5 py-2 rounded font-semibold shadow">
+      DOWNLOAD WHITEPAPER
+    </button>
+  </div>
+  <!-- Main Section -->
+  <div class="max-w-5xl mx-auto p-4 md:p-6">
+
+
+
+
+    <!-- Left: Text Content -->
+    <div class="md:col-span-2 text-gray-800 space-y-5">
+      <!-- Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-6">
+        <!-- Left: Text -->
+        <div class="md:col-span-2 space-y-4">
+          <p>
+            When models fail to produce promised results,
+            leaders find themselves faced with two options:
+            persist with incomplete AI programmes, or risk
+            strategic irrelevance. Fortunately, there’s an
+            alternative: fortify the existing strategy with
+            knowledge graphs to execute as intended.
+          </p>
+
+          <p>Pairing LLMs with knowledge graphs creates a neuro
+            symbolic AI system capable of producing
+            accurate, contextual, traceable outputs that leaders can trust. Combined, these technologies
+            unlock enterprise data in ways that standalone LLMs cannot: creating high-value, context
+            specific insights, building user confidence, reducing operational risk, and enabling AI agents
+            that can act on behalf of users in predictable, transparent ways.</p>
+
+        </div>
+
+        <!-- Right: Image -->
+        <div class="flex justify-center md:justify-end">
+          <img src="assets/images/image 73.png" alt="Ebook Cover"
+            class="w-full md:w-[320px] lg:w-[380px] h-auto object-contain">
+        </div>
+      </div>
+
+
+
+
+
+      <h2 class="font-semibold">Read the whitepaper to discover how knowledge graphs and LLMs together can help you
+        deliver on your AI vision</h2>
+
+      <p class="font-medium">
+        <span id="downloadText" class="text-red-600 font-bold cursor-pointer hover:underline">DOWNLOAD WHITEPAPER</span>
+      </p>
+    </div>
+
+
+  </div>
+
+  <!-- Footer -->
+  <div id="footer" class="mt-10"></div>
+
+  <!-- JS -->
+  <script>
+    // Load navbar and footer
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('navbar').innerHTML = data);
+
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('footer').innerHTML = data);
+
+    // Register actions
+    function goRegister() {
+      window.open('ebook.html', '_blank');
+    }
+
+    document.getElementById('downloadBtn').addEventListener('click', goRegister);
+    document.getElementById('downloadText').addEventListener('click', goRegister);
+  </script>
+
+</body>
+
+</html>
